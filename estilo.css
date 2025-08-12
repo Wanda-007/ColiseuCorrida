@@ -1,0 +1,32 @@
+h2 {
+font-size: 25px;
+color: rgb(rgb(136, 20, 20), rgb(4, 105, 4), rgb(2, 2, 54))
+fontfamily: georgia, 'Times New Roman', Times, serif;
+}
+.titulo{
+    background-color: blueviolet;
+    text-align: center;
+    color:rgb(246, 246, 246);
+    font-size: 35px;
+}
+.Zipzzy{
+    color:rgb(0, 0, 0);
+}
+.Laranja{
+    color: rgb(0, 0, 0);
+}
+.Verde{
+    color: rgb(0, 0, 0);
+}
+.Azul{
+    color: rgb(0, 0, 0);
+}
+.esquerda {
+text-align: center;
+}
+.centro{
+    text-align: center;
+}
+.direita{
+    text-align: center;
+}
